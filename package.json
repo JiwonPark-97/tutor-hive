@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@fullcalendar/interaction": "^6.1.15",
+    "jwt-decode": "^4.0.0",
+    "mdb-react-ui-kit": "^9.0.0",
+    "react-modal": "^3.16.3"
+  }
+}

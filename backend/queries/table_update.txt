@@ -1,0 +1,37 @@
+alter table Courses
+add constraint unique_course_combo unique (abbr, courseNum);
+
+alter table TutorAvailability
+add constraint unique_tutor_availability_combo unique (tutorID, datOfWeek, startTime, endTime);
+
+# blocking overlapping appointments too complex for mysql constraint
+# handle in software logic
+-- alter table Appointments
+-- add constraint unique_tutor_appointment unique (tutorID, apDate, startTime
+
+alter table Tutors
+add column studentID int,
+add constraint fk_studentID foreign key (studentID) references Students(uID) on delete set null;
+
+select * from Tutors;
+select * from Students;
+
+insert into Students (firstName, lastName) values
+('John', 'Doe'),
+('Jane', 'Smith'),
+('Robert', 'Johnson');
+
+alter table Appointments
+modify column status ENUM ('Scheduled', 'Completed', 'Cancelled', 'No Show') DEFAULT 'Scheduled';
+
+create table Feedback (
+	fID int auto_increment,
+    apID int not null,
+    writerID int not null,
+    receiverID int not null,
+    isFromStudent tinyint(1) not null,
+    feedbackText varchar(500) not null,
+    primary key (fID),
+    foreign key (apID) references Appointments (apID) on delete cascade
+);
+

@@ -1,0 +1,703 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+html
+{
+    font-family: 'Roboto';
+    line-height: 1.10;
+    overflow: auto !important;
+}
+
+/* body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    padding-top: 60px;
+
+} */
+
+.login
+{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 79vh;
+    background-color: #f4f4f4;
+    padding-top: 60px;
+}
+
+html,
+body
+{
+    margin: 0;
+    padding: 0;
+}
+
+header
+{
+    box-shadow: 1px 0.5px 4px gray;
+    background-color: orange;
+    width: 100%;
+
+}
+
+/* Top bar styling */
+.top-bar
+{
+    width: 100%;
+    height: 50px;
+    background-color: #f49925;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    /* Align the text to the left */
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding-left: 20px;
+    /* Optional: adds some padding to the left of the text */
+    position: fixed;
+    /* Keep the bar fixed at the top */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    /* Ensures the bar is on top of other content */
+}
+
+/* Container for the form and image */
+.form-container
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: white;
+    /* padding: 20px; */
+    border-radius: 8px;
+    /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+}
+
+/* 
+Input field styles
+input[type="text"],
+input[type="password"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    height: 28px;
+} */
+
+input[type="text"]:focus,
+input[type="password"]:focus
+{
+    border-color: #f49925;
+    outline: none;
+}
+
+/* img {
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+} */
+
+/* label {
+            font-size: 16px;
+            margin-bottom: 5px;
+        } */
+
+#submit
+{
+    width: 50%;
+}
+
+form-container
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form_row
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    align-items: center;
+    gap: 1rem;
+}
+
+.form_column
+{
+    padding: 1rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 50%;
+    padding-left: 25%;
+}
+
+form.login_form
+{
+    font-size: 125%;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    width: 100%;
+}
+
+.form_row
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    align-items: center;
+    gap: 1rem;
+}
+
+nav
+{
+    font-size: 125%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    align-items: center;
+}
+
+.nav_leftside
+{
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+
+p
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-weight: bold;
+}
+
+.nav_rightside
+{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.side_bar
+{
+    display: flex;
+    flex-direction: column;
+    width: 15%;
+    /* Fixed width for sidebar */
+    min-width: 200px;
+    /* Prevent the sidebar from shrinking too much */
+    height: 100%;
+    /* Full height of the parent */
+}
+
+.sidebar-link 
+{
+    text-decoration: none;
+    color: inherit;
+    transition: background-color 0.2s ease;
+}
+  
+.sidebar-link.active 
+{
+    background-color: #d3d3d3; /* or whatever color you want */
+}
+
+ul
+{
+
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    /* gap: 2rem; */
+    /* padding-top: 20px; */
+    /* border: 1px solid lightgray; */
+    margin: 0;
+    /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+}
+
+li
+{
+    /* 
+    taking out for the sidebar!!
+    padding: 5px;
+    padding-right: 9px; */
+    display: flex;
+    border: 1px solid lightgray;
+    flex-direction: row;
+    align-items: center;
+}
+
+a
+{
+    text-decoration: none;
+    color: black;
+}
+
+.side_bar button
+{
+    font-size: 17px;
+    padding: 0px;
+}
+
+.MuiButton-root.MuiButton-contained.profile_button
+{
+    display: flex;
+    background-color: orange;
+    align-items: center;
+    justify-content: end;
+    padding: 0px;
+    box-shadow: none;
+}
+
+.TH_button
+{
+    background-color: orange;
+    border-radius: 80px;
+    border: 0px;
+}
+
+output
+{
+    color: red;
+}
+
+/* #calendar_wrapper {
+    width: 50%; 
+    margin: 0 auto; 
+  }
+  
+  #calendar {
+    font-size: 0.8rem; 
+  }
+  
+  .fc {
+    transform: scale(1.0); 
+    transform-origin: top left; 
+  } */
+
+.main_content
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    width: 100%;
+    /* Take up the remaining space */
+    /* max-width: 800px; DONT DO BASED OFF USER FEEDBACK
+    Limit maximum width */
+    margin: 0.5rem;
+    /* Center the calendar in the remaining space */
+    padding: 10px;
+    gap: 1rem;
+}
+
+.main
+{
+    display: flex;
+    flex-direction: row;
+    height: 85vh;
+    /* Full page height */
+    /* overflow: hidden; */
+    /* Avoid overflow issues */
+    justify-content: center;
+    /* Center the calendar wrapper */
+    align-items: flex-start;
+}
+
+.fc
+{
+    display: flex;
+    flex-direction: column;
+    font-size: 1em;
+    width: 100vh;
+    max-width: 600px;
+    /* Limit calendar width for better readability */
+    height: 500px;
+    width: 100%;
+    /* Take full width of the main_content */
+    max-width: 100%;
+    /* Prevent overflow */
+    margin: 0 auto;
+}
+
+.main_content .MainPageHeader
+{
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.body_content p
+{
+    font-weight: normal;
+    font-size: 20px;
+    margin-bottom: 3px;
+}
+
+.fc .fc-toolbar-title
+{
+    font-size: 24px;
+}
+
+@media screen and (max-width: 768px)
+{
+    .main
+    {
+        flex-direction: row;
+        /* Maintain the row layout */
+    }
+
+    .side_bar
+    {
+        width: 20%;
+        /* Shrink the sidebar slightly */
+    }
+
+    .main_content
+    {
+        max-width: 100%;
+        /* Allow calendar wrapper to use available space */
+        padding: 5px;
+    }
+
+    .fc
+    {
+        width: 100%;
+        /* Make the calendar adjust to the screen size */
+    }
+}
+
+.log_out
+{
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.role
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 35px;
+    justify-content: center;
+}
+
+.MuiButton-root.role_button
+{
+    font-weight: bold;
+    margin-left: 10px;
+    border-color: black;
+    color: black;
+}
+
+.dropdown
+{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    color: pink;
+    min-width: 135px;
+    z-index: 1;
+}
+
+.dropdown-content button
+{
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    width: 140px;
+    font-size: medium;
+    font-weight: bold
+}
+
+.dropdown-content button:hover
+{
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content
+{
+    display: block;
+}
+
+.dropdown:hover .role_button
+{
+    background-color: #3e8e41;
+}
+
+.back_arrow_btn
+{
+    background-color: #f49925;
+    border-radius: 15px;
+    height: 50px;
+}
+
+.back_arrow
+{
+    display: flex;
+}
+
+.cancel_btn
+{
+    color: red;
+    border-radius: 10px;
+    height: 33px;
+    border-color: antiquewhite;
+}
+
+.new_apt_btn
+{
+    font-size: medium;
+    margin-bottom: 5px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border-color: antiquewhite;
+}
+
+.new_apt_link
+{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.top-row
+{
+    display: flex;
+    width: 100%;
+    /* Take full width of the main_content */
+    max-width: 100%;
+    /* Prevent overflow */
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#calender
+{
+    width: 100%;
+    /* Occupy the full width of the parent */
+    max-width: 100%;
+    /* Prevent overflow */
+    height: auto
+}
+
+.top-row-apt-detail
+{
+    display: flex;
+    width: 100%;
+    /* Take full width of the main_content */
+    max-width: 100%;
+    /* Prevent overflow */
+    margin: 0 auto;
+    gap: 11rem;
+    align-items: center;
+}
+
+
+/* nprogress.css */
+#nprogress .bar
+{
+    background: rgb(0, 162, 255);
+    height: 4px;
+}
+
+#nprogress .peg
+{
+    box-shadow: 0 0 10px rgb(0, 103, 162), 0 0 5px rgb(0, 103, 162);
+}
+
+.role_button
+{
+    background-color: #f49925;
+}
+
+.MuiButton-root.MuiButton-contained
+{
+    background-color: #f49925;
+    width: 30%;
+}
+
+/* .MuiButton-root.MuiButton-contained .enroll-button
+{
+    background-color: green !important;
+} */
+.MuiMenuItem-root
+{
+    background-color: transparent;
+}
+
+.new_app_button.MuiButton-root.MuiButton-contained
+{
+    background-color: transparent;
+    width: 25%;
+    border: 1px solid black;
+    box-shadow: none;
+}
+
+.fc-timegrid-slot
+{
+    height: 100px !important;
+    /* Adjust the height for 30-minute slots */
+}
+
+/* Dropdown Button */
+.dropbtn
+{
+    background-color: #3498DB;
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    min-width: 120px;
+}
+
+/* Dropdown button on hover & focus */
+.dropbtn:hover,
+.dropbtn:focus
+{
+    background-color: #2980B9;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown
+{
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content
+{
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    min-width: 100px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content button
+{
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content button:hover
+{
+    background-color: #ddd;
+}
+
+/* Show the dropdown menu (use JS to add this class to the .dropdown-content container when the user clicks on the dropdown button) */
+.show
+{
+    display: block;
+}
+
+.fc .fc-list-table {
+    width: None !important;
+}
+
+.fc table {
+    table-layout: inherit;
+}
+
+/* .fc-theme-standard td, .fc-theme-standard th {
+     border: None !important;
+} */
+
+.fc .fc-list-event:hover {
+    background-color: white !important; 
+    color: black !important;
+    cursor: pointer !important;
+}
+
+.fc-event:hover {
+    border: 1px solid white !important;
+    color: white !important;
+    text-decoration: none !important;
+}
+
+.fc-event {
+    border: 1.5px solid white !important;
+}
+
+:root {
+    --fc-list-event-dot-width: None !important;
+    --fc-list-event-hover-bg-color: None !important; 
+}
+
+.selected-event {
+    border: 2px solid darkblue !important;
+}
+
+.fc-event {
+    min-height: 20px !important;
+    font-size: 12px;
+  }
+
+  .fc-scroller {
+    max-height: 500px;
+    overflow-y: auto;
+  }
+  
+ 
+  /* Force wider columns in time grid */
+.fc-timegrid-col {
+    min-width: 200px !important; /* Adjust width */
+    max-width: 250px !important; /* Prevent excessive width */
+  }
+  
+  /* Optional: Increase slot height for better spacing */
+  .fc-timegrid-slot {
+    height: 50px !important;
+  }
+  
+  .fc-timegrid-event {
+    margin-right: 3px !important; /* Adds spacing between events */
+  }
+  
+

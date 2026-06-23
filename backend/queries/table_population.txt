@@ -1,0 +1,29 @@
+insert into Tutors (firstName, lastName) values 
+('John', 'Doe'),
+('Jane', 'Smith'),
+('Robert', 'Johnson');
+
+insert into Students (firstName, lastName) values
+('Alice', 'Brown'),
+('Tom', 'Davis'),
+('Emma', 'Wilson');
+
+insert into Courses (abbr, courseNum, courseName) values
+('CS', 4000, 'Capstone Design'),
+('MATH', 1210, 'Calculus I'),
+('CS', 5530, 'Databases');
+
+insert into TutorCourses (tutorID, courseID) values
+(1, 1),
+(2, 2),
+(3, 3);
+
+insert into TutorAvailability (tutorID, datOfWeek, startTime, endTime) values
+(1, 'Mon', '09:00:00', '13:00:00'),
+(2, 'Tue', '10:00:00', '15:00:00'),
+(3, 'Wed', '08:00:00', '11:00:00');
+
+insert into Appointments (tutorID, studentID, courseID, apDate, startTime, endTime, status) values 
+(1, 1, 1, '2024-11-18', '09:00:00', '10:00:00', 'Completed'),
+(2, 2, 2, '2024-11-19', '13:00:00', '14:00:00', 'Scheduled'),
+(3, 3, 3, '2024-11-20', '10:00:00', '11:00:00', 'Cancelled');

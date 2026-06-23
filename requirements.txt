@@ -1,0 +1,9 @@
+behave
+behave-django
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
+drf-yasg
+PyYAML
+python-dotenv
+openai

@@ -1,0 +1,54 @@
+create table Students (
+    uID int auto_increment,
+    firstName varchar(50) not null,
+    lastName varchar(50) not null,
+    primary key(uID)
+);
+
+create table Tutors (
+    uID int auto_increment,
+    firstName varchar(50) not null,
+    lastName varchar(50) not null,
+    primary key(uID)
+);
+
+create table Courses (
+    courseID int auto_increment,
+    abbr varchar(50) not null,
+    courseNum int not null,
+    courseName  varchar(100) not null,
+    primary key (courseID)
+);
+
+create table TutorCourses (
+    tutorID int,
+    courseID int,
+    primary key (tutorID, courseID),
+    foreign key (tutorID) references Tutors(uID) on delete cascade,
+    foreign key (courseID) references Courses(courseID) on delete cascade
+);
+
+create table TutorAvailability (
+    avID int auto_increment,
+    tutorID int not null,
+    datOfWeek ENUM('Mon', 'Tue', 'Wed', 'Thur', 'Fri', 'Sat', 'Sun') not null,
+    startTime time not null,
+    endTime time not null,
+    primary key (avID),
+    foreign key (tutorID) references Tutors (uID) on delete cascade
+);
+
+create table Appointments (
+    apID int auto_increment,
+    tutorID int not null,
+    studentID int not null,
+    courseID int not null,
+    apDate date not null,
+    startTime time not null,
+    endTime time not null,
+    status ENUM('Scheduled', 'Completed', 'Cancelled') default 'Scheduled',
+    primary key (apID),
+    foreign key (tutorID) references Tutors (uID) on delete cascade,
+    foreign key (studentID) references Students (uID) on delete cascade,
+    foreign key (courseID) references Courses (courseID) on delete cascade
+);
